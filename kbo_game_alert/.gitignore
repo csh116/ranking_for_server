@@ -1,0 +1,5 @@
+.env
+.kbo_alert_state.json
+kbo-alert.log
+__pycache__/
+*.pyc
